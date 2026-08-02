@@ -1,0 +1,41 @@
+import numpy as np
+er = np.random.default_rng(seed=1000)
+arr=er.integers(10,size=5)
+n2=er.integers(10,size=(3,4))
+n3=er.integers(10,size=(3,2,4))
+print("n1: ",arr)
+print("n2: ",n2)
+print("n3: ",n3)
+print("Dimension:",n2.ndim)
+print("Size of Array: ",n2.size)
+print("Shape of Array: ",n2.shape)
+print("Data Type: ",arr.dtype)
+print("Item size of Aray: ",n2.itemsize)
+print("Memory of Array: ",arr.nbytes)
+print("Transpose of Array: ",n2.T)
+
+
+Outputs:
+n1:  [2 5 8 6 8]
+n2:  [[4 2 2 5]
+ [5 2 1 4]
+ [2 2 7 1]]
+n3:  [[[5 0 8 8]
+  [8 6 2 7]]
+
+ [[1 6 9 1]
+  [6 1 2 4]]
+
+ [[2 9 6 8]
+  [6 3 8 4]]]
+Dimension: 2
+Size of Array:  12
+Shape of Array:  (3, 4)
+Data Type:  int64
+Item size of Aray:  8
+Memory of Array:  40
+Transpose of Array:  [[4 5 2]
+ [2 2 2]
+ [2 1 7]
+ [5 4 1]]
+==========================================================================
